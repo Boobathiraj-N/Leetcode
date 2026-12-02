@@ -162,6 +162,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3005-count-elements-with-maximum-frequency](https://github.com/Boobathiraj-N/Leetcode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/Boobathiraj-N/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3046-split-the-array](https://github.com/Boobathiraj-N/Leetcode/tree/main/3046-split-the-array/) | Easy |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/Boobathiraj-N/Leetcode/tree/main/3065-minimum-operations-to-exceed-threshold-value-i/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Boobathiraj-N/Leetcode/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3074-apple-redistribution-into-boxes](https://github.com/Boobathiraj-N/Leetcode/tree/main/3074-apple-redistribution-into-boxes/) | Easy |
 | [3079-find-the-sum-of-encrypted-integers](https://github.com/Boobathiraj-N/Leetcode/tree/main/3079-find-the-sum-of-encrypted-integers/) | Easy |
